@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.0](https://github.com/shoji-labs/PwrCortex/compare/v0.10.1...v0.11.0) (2026-12-15)
+
+
+### Features
+
+* PwrCortex under Shoji Labs ([514bce2](https://github.com/shoji-labs/PwrCortex/commit/514bce2c6b0bfbbda5ccf0e43c74644b93b69b2c))
+
 ## [0.10.0](https://github.com/shoji-labs/PwrCortex/compare/v0.9.0...v0.10.0) (2026-04-19)
 
 
