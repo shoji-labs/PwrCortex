@@ -2,8 +2,11 @@ function Get-LLMProviders {
 <#
 .SYNOPSIS
     List configured providers, default models, and API key status.
+
+.LINK
+    https://shoji-labs.github.io/docs/pwrcortex/get-llmproviders
 #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrcortex/get-llmproviders')]
     param()
     $c = $script:C; $b = $script:Box
     Write-Host ""; script:Write-Rule -Label 'PROVIDERS' -Color $c.Slate

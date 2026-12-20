@@ -42,8 +42,11 @@ function Invoke-LLMSwarm {
 .EXAMPLE
     # Pipeline
     "Summarise all .log files in C:\Logs" | Invoke-LLMSwarm -Provider Anthropic
+
+.LINK
+    https://shoji-labs.github.io/docs/pwrcortex/invoke-llmswarm
 #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrcortex/invoke-llmswarm')]
     [OutputType([PSCustomObject])]
     param(
         [Parameter(Mandatory, ValueFromPipeline, Position=0)]

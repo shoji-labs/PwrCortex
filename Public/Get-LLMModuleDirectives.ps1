@@ -21,8 +21,11 @@ function Get-LLMModuleDirectives {
 .EXAMPLE
     # See full directive for a specific module
     Get-LLMModuleDirectives | Where-Object Module -eq 'Az.Compute' | Select-Object -Expand Directive
+
+.LINK
+    https://shoji-labs.github.io/docs/pwrcortex/get-llmmoduledirectives
 #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrcortex/get-llmmoduledirectives')]
     param([switch]$ListAvailable)
 
     $modules = if ($ListAvailable) { Get-Module -ListAvailable } else { Get-Module }

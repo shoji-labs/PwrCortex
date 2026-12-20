@@ -33,8 +33,11 @@ function Push-LLMInput {
 
 .EXAMPLE
     Import-Csv data.csv | Push-LLMInput "Summarize trends in this dataset" -Provider Anthropic -Quiet
+
+.LINK
+    https://shoji-labs.github.io/docs/pwrcortex/push-llminput
 #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrcortex/push-llminput')]
     [OutputType([PSCustomObject])]
     param(
         [Parameter(Mandatory, Position=0)]
