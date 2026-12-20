@@ -11,8 +11,11 @@ function Expand-LLMProcess {
 .EXAMPLE
     $r = Invoke-LLM "Give me 5 steps to audit PS module permissions" -Provider Anthropic -Quiet
     Expand-LLMProcess $r
+
+.LINK
+    https://shoji-labs.github.io/docs/pwrcortex/expand-llmprocess
 #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrcortex/expand-llmprocess')]
     param(
         [Parameter(Mandatory, ValueFromPipeline)]
         [PSCustomObject]$Response,

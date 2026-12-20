@@ -46,8 +46,11 @@ function Invoke-LLMAgent {
 
 .EXAMPLE
     Invoke-LLMAgent "List all loaded modules that have a claude.md directive" -Provider Anthropic
+
+.LINK
+    https://shoji-labs.github.io/docs/pwrcortex/invoke-llmagent
 #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrcortex/invoke-llmagent')]
     [OutputType([PSCustomObject])]
     param(
         [Parameter(Mandatory, ValueFromPipeline, Position=0)]

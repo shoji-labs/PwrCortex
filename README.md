@@ -3,6 +3,8 @@
 Agentic LLM swarm engine for PowerShell.
 Environment-aware. Pipeline-native. claude.md-driven.
 
+**Documentation:** [shoji-labs.github.io/docs/pwrcortex](https://shoji-labs.github.io/docs/pwrcortex/). `Get-Help <command> -Online` opens a command's page.
+
 ```powershell
 Install-Module PwrCortex
 ```

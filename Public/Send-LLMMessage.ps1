@@ -12,8 +12,11 @@ function Send-LLMMessage {
 
 .EXAMPLE
     $chat | Send-LLMMessage "Show me how to parse JSON in PS"
+
+.LINK
+    https://shoji-labs.github.io/docs/pwrcortex/send-llmmessage
 #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrcortex/send-llmmessage')]
     [OutputType([PSCustomObject])]
     param(
         [Parameter(Mandatory, ValueFromPipeline)]

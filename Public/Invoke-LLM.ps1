@@ -24,8 +24,11 @@ function Invoke-LLM {
     Invoke-LLM "What modules do I have for HTTP?" -Provider Anthropic -WithEnvironment
 .EXAMPLE
     Get-Content prompts.txt | Invoke-LLM -Provider OpenAI -Quiet | Export-Csv out.csv
+
+.LINK
+    https://shoji-labs.github.io/docs/pwrcortex/invoke-llm
 #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrcortex/invoke-llm')]
     [OutputType([PSCustomObject])]
     param(
         [Parameter(Mandatory, ValueFromPipeline, Position=0)]

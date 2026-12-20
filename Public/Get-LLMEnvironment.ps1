@@ -3,8 +3,11 @@ function Get-LLMEnvironment {
 .SYNOPSIS
     Returns a live snapshot of the current PowerShell environment as a rich object.
     Automatically injected into system prompts when -WithEnvironment is used.
+
+.LINK
+    https://shoji-labs.github.io/docs/pwrcortex/get-llmenvironment
 #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrcortex/get-llmenvironment')]
     param()
     Write-Verbose "Capturing PS environment snapshot"
     $modules = Get-Module | Select-Object Name, Version, ModuleType

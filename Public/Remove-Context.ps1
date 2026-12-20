@@ -31,9 +31,12 @@ function Remove-Context {
 .EXAMPLE
     $global:context | Where-Object { $_.Command -like '*secret*' } | Remove-Context
     # Scrubs entries matching a pattern before the next agent call.
+
+.LINK
+    https://shoji-labs.github.io/docs/pwrcortex/remove-context
 #>
     [CmdletBinding(SupportsShouldProcess, ConfirmImpact = 'Medium',
-        DefaultParameterSetName = 'All')]
+        DefaultParameterSetName = 'All', HelpUri = 'https://shoji-labs.github.io/docs/pwrcortex/remove-context')]
     param(
         [Parameter(ParameterSetName = 'Last', Mandatory)]
         [ValidateRange(1, [int]::MaxValue)]

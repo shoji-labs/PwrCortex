@@ -10,8 +10,11 @@ function Enter-LLMChat {
 .EXAMPLE
     $chat = New-LLMChat -Provider Anthropic -WithEnvironment -Agentic -Name "Dev"
     Enter-LLMChat $chat
+
+.LINK
+    https://shoji-labs.github.io/docs/pwrcortex/enter-llmchat
 #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrcortex/enter-llmchat')]
     param(
         [Parameter(Mandatory, ValueFromPipeline)]
         [PSCustomObject]$Chat
